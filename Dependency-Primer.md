@@ -29,7 +29,7 @@ To ensure that your cameras can operate on your wireless network, you'll need to
 
 2. Visit `http://[CAMERA_IP]/adm/get_group.cgi?group=WIRELESS` and verify that the `wlan_essid` parameter has a value equal to your wireless network name.
 
-3. In your browser's address bar, paste http://[CAMERA_IP]/adm/get_group.cgi?group=WIRELESS&wpa_ascii=[YOUR_NETWORK_PASSWD]`, again  substituting your camera's actual IP address for `[CAMERA_IP]` and your wireless network's password for `[YOUR_NETWORK_PASSWD]`.
+3. In your browser's address bar, paste `http://[CAMERA_IP]/adm/get_group.cgi?group=WIRELESS&wpa_ascii=[YOUR_NETWORK_PASSWD]`, again  substituting your camera's actual IP address for `[CAMERA_IP]` and your wireless network's password for `[YOUR_NETWORK_PASSWD]`.
 
 4. If you visit http://[CAMERA_IP]/adm/get_group.cgi?group=WIRELESS again, you'll notice that the `wpa_ascii` parameter doesn't contain a value. This is normal.
 
