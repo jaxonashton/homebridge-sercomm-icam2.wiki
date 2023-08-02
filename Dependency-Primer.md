@@ -29,10 +29,10 @@ To ensure that your cameras can operate on your wireless network, you'll need to
 
 2. Visit `http://[CAMERA_IP]/adm/get_group.cgi?group=WIRELESS` and verify that the `wlan_essid` parameter has a value equal to your wireless network name.
 
-3. In your browser's address bar, paste `http://[CAMERA_IP]/adm/get_group.cgi?group=WIRELESS&wpa_ascii=[YOUR_NETWORK_PASSWD]`, again  substituting your camera's actual IP address for `[CAMERA_IP]` and your wireless network's password for `[YOUR_NETWORK_PASSWD]`.
+3. In your browser's address bar, paste `http://[CAMERA_IP]/adm/set_group.cgi?group=WIRELESS&wpa_ascii=[YOUR_NETWORK_PASSWD]`, again  substituting your camera's actual IP address for `[CAMERA_IP]` and your wireless network's password for `[YOUR_NETWORK_PASSWD]`.
 
-4. If you visit http://[CAMERA_IP]/adm/get_group.cgi?group=WIRELESS again, you'll notice that the `wpa_ascii` parameter doesn't contain a value. This is normal.
+4. If you visit `http://[CAMERA_IP]/adm/get_group.cgi?group=WIRELESS` again, you'll notice that the `wpa_ascii` parameter doesn't contain a value. This is normal.
 
 5. At this time, it should be safe to disconnect the Ethernet cable and power cycle your camera. Allow the device to boot back up, and wait for the center light to illuminate, representing that it has network connectivity. To test the video feed, you can use any application that supports RTSP streams (like [VLC](https://www.videolan.org/vlc/)). In most cases, a standard browser will not resolve `rtsp://` URLs.
 
-Once you've verified that the feed is working, [you're ready to start integrating the camera into Homebridge](https://github.com/Falc0n2k/Homebridge-Sercomm-iCamera2#getting-started).
+Once you've verified that the feed is working, [you're ready to start integrating the camera into Homebridge](https://github.com/jaxonashton/Homebridge-Sercomm-iCamera2#getting-started).
