@@ -23,7 +23,7 @@ During step 5 above, I found that the UI didn't load for me. If this happens to 
 
 ### Setting up wireless connectivity
 
-To ensure that your cameras can operate on your wireless network, you'll need to configure it to use your SSID (`plan_essid`) and password (`wpa_ascii`).
+To ensure that your cameras can operate on your wireless network, you'll need to configure it to use your SSID (`wlan_essid`) and password (`wpa_ascii`).
 
 1. In your browser's address bar, paste `http://[CAMERA_IP]/adm/set_group.cgi?group=WIRELESS&wlan_essid=[YOUR_NETWORK_NAME]`. Substitute your camera's actual IP address for `[CAMERA_IP]` and your wireless network name for `[YOUR_NETWORK_NAME]`. If your network name contains spaces, you can try using `%20` between each word to represent spaces.
 
